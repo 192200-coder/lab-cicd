@@ -50,11 +50,11 @@ def raiz(resp: Response):
     cerrar(resp)
     return {"replica": REPLICA, "contador": contador, "contador_en": origen, "version": VERSION, "lento": lento, "equipo": "Equipo full IA"}
 
-
+##ctl z
 @app.get("/health")
 def health(resp: Response):
     cerrar(resp)
-    if True:
+    if os.getenv("ROMPER_HEALTH") == "1":
         resp.status_code = 500
         return {"ok": False, "replica": REPLICA}
     return {"ok": True, "replica": REPLICA}
