@@ -50,7 +50,7 @@ def raiz(resp: Response):
     cerrar(resp)
     return {"replica": REPLICA, "contador": contador, "contador_en": origen, "version": VERSION, "lento": lento, "equipo": "Equipo full IA"}
 
-
+#cambiossss
 @app.get("/health")
 def health(resp: Response):
     cerrar(resp)
